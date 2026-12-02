@@ -33,7 +33,7 @@ A aplicação permite:
 ## Estrutura do projeto
 
 ```text
-PL_01_SamirisSantos/
+Webscraping/
 │
 ├── main.py                  # Menu principal da aplicação
 ├── README.md                # Documentação do projeto
